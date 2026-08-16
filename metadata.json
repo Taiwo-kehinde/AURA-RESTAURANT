@@ -1,0 +1,6 @@
+{
+  "name": "AURA Artisanal Dining",
+  "description": "Artisanal dining experience featuring table reservations, curated chef's selection, interactive culinary menu, and table order bag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

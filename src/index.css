@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #0b0a08;
+    color: #e8e4dc;
+  }
+}
+
+.font-serif-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-sans-modern {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom subtle gold sheen and scrollbar styling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.gold-glow {
+  box-shadow: 0 0 35px -5px rgba(223, 183, 67, 0.25);
+}
+
+.gold-border-glow {
+  border-color: rgba(223, 183, 67, 0.4);
+  box-shadow: inset 0 0 15px rgba(223, 183, 67, 0.08), 0 0 20px rgba(223, 183, 67, 0.15);
+}
+
